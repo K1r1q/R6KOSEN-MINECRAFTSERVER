@@ -1,0 +1,2 @@
+# R6KOSEN-MINECRAFTSERVER
+サーバーデータ保存用リポジトリ
